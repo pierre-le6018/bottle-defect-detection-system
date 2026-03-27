@@ -1,0 +1,11 @@
+[project]
+name = "requirement-extraction-agents"
+version = "0.1.0"
+description = "A two-agent MVP that extracts structured requirements from documents and verifies them for faithfulness."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.14.0",
+    "pypdf>=4.0.0",
+    "python-dotenv>=1.0.0",
+]
